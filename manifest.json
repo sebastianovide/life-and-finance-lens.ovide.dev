@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#008080",
     "theme_color": "#008080",
-    "description": "A new Flutter project.",
+    "description": "Plan your life and money on one timeline, from today to retirement.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
